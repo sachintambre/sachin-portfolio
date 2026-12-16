@@ -1,0 +1,7 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#0c110f"></rect>
+  <text x="32" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-3">
+    <tspan fill="#f4f7f5">S</tspan><tspan fill="#64d99b">T</tspan>
+  </text>
+</svg>
