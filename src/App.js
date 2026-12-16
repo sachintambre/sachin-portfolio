@@ -243,7 +243,7 @@ function App() {
 
               <div className="profile-image-wrapper">
                 <img
-                  src="/profile.png"
+                  src={`${process.env.PUBLIC_URL}/profile.png`}
                   alt="Sachin Tambre developer avatar"
                   className="profile-image"
                 />
