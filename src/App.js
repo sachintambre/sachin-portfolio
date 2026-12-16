@@ -159,7 +159,7 @@ function App() {
 
         <div className="nav-actions">
           <a
-            href="/SACHINTAMBRE.pdf"
+            href={`${process.env.PUBLIC_URL}/SACHINTAMBRE.pdf`}
             download="SACHINTAMBRE.pdf"
             className="nav-resume-button"
           >
